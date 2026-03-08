@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Brendan Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Public+Sans:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/modern-layout.css">
+    <link rel="stylesheet" href="css/references.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-bg"></div>
+        <a href="index.html" class="logo">Brendan<span>.</span></a>
+        <nav class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="works.html">Works</a>
+            <a href="experience.html">Experience</a>
+            <a href="education.html">Education</a>
+            <a href="resume.html">Resume</a>
+            <a href="references.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main class="main-content references-wrapper">
+
+        <h2>Get in Touch.</h2>
+
+        <div class="contact-info">
+            loremipsum8@gmail.com | +63 977 388 8888
+        </div>
+
+        <div class="social-links">
+            <a href="https://www.facebook.com/brendan.millares.5/" target="_blank" title="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/alive.kaiserlou" target="_blank" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+
+        <p class="sub">Have a project or collaboration in mind? Send a message.</p>
+
+        <form id="contactForm" action="https://formsubmit.co/brendanxiao@gmail.com" method="POST">
+
+            <input type="hidden" name="_subject" value="New Message from Portfolio">
+            <input type="hidden" name="_captcha" value="false">
+
+           
+            <input type="text" name="_honey" style="display:none !important" tabindex="-1" autocomplete="off">
+
+            <div class="input-group">
+                <label for="inputName">Name</label>
+                <input type="text" id="inputName" name="name" placeholder="Your Name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="inputEmail">Email</label>
+                <input type="email" id="inputEmail" name="email" placeholder="Your Email Address" required>
+            </div>
+
+            <div class="input-group">
+                <label for="inputMessage">Message</label>
+                <textarea id="inputMessage" name="message" rows="4" placeholder="Tell me about your project" required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div class="ref-section">
+            <h2>Professional References</h2>
+            <div class="ref-grid">
+                <div class="ref-card">
+                    <h3>Dr. Alexander Sterling</h3>
+                    <h4>Chief Technology Officer</h4>
+                    <p>Nexus Solutions Global</p>
+                    <p>a.sterling@nexusglobal.com</p>
+                </div>
+                <div class="ref-card">
+                    <h3>Ms. Cassandra Wu</h3>
+                    <h4>Head of Financial Analytics</h4>
+                    <p>Vanguard Analytics</p>
+                    <p>c.wu@vanguard.com</p>
+                </div>
+                <div class="ref-card">
+                    <h3>Engr. Robert Valdes</h3>
+                    <h4>Dean, College of Engineering</h4>
+                    <p>De La Salle University</p>
+                    <p>robert.valdes@dlsu.edu.ph</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="credits">
+            Design Reference: <a href="https://themewagon.github.io/luther/" target="_blank">Luther Template</a>
+        </div>
+
+    </main>
+
+  
+    <script src="js/references.js?v=2"></script>
+
+</body>
+</html>
